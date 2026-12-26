@@ -18,6 +18,8 @@ const products = [
   { number: '02', name: 'Awesome OpenCode', category: t.awesomeCategory, icon: '✳', description: t.awesomeDescription, url: 'https://github.com/weisser-dev/awesome-opencode', website: null, state: t.active, license: t.openSource, className: 'awesome' },
   { number: '03', name: 'OpenDisplayHub', category: t.displayCategory, icon: '', description: t.displayDescription, url: 'https://github.com/weisser-dev/opendisplayhub', website: pathFor('wearables', locale), state: t.active, license: t.openSource, className: 'display-hub' },
   { number: '04', name: 'Open Model Prism', category: t.prismCategory, icon: '◇', description: t.prismDescription, url: 'https://github.com/weisser-dev/open-model-prism', website: 'https://weisser-dev.github.io/open-model-prism/', state: t.archived, license: t.sourceAvailable, className: 'prism' },
+  { number: '05', name: 'VisionClaude', category: t.visionCategory, icon: '◆', description: t.visionDescription, url: 'https://github.com/weisser-dev/visionclaude-v2', website: 'https://weisser-dev.github.io/visionclaude-v2/', state: t.active, license: t.openSource, className: 'vision' },
+  { number: '06', name: 'secret4agent', category: t.secretCategory, icon: '◈', description: t.secretDescription, url: 'https://github.com/weisser-dev/secret4agent', website: null, state: t.active, license: t.openSource, className: 'secret' },
 ];
 ---
 <Base locale={locale} page="home" title={t.metaTitle} description={t.metaDescription}>
@@ -33,7 +35,7 @@ const products = [
       <div class="visual-core"><span class="orbit orbit-one"></span><span class="orbit orbit-two"></span><span class="core-symbol">✳</span><span class="orbit-chip chip-glass">◉</span><span class="orbit-chip chip-code">✳</span><span class="orbit-chip chip-prism">◇</span></div>
       <div class="visual-bottom"><span>{t.heroNote}</span><span>↗</span></div>
     </div>
-    <div class="hero-index" aria-hidden="true"><span>01 — OPENGLASSUI</span><span>02 — AWESOME OPENCODE</span><span>03 — OPENDISPLAYHUB</span><span>04 — OPEN MODEL PRISM</span></div>
+    <div class="hero-index" aria-hidden="true"><span>01 — OPENGLASSUI</span><span>02 — AWESOME OPENCODE</span><span>03 — OPENDISPLAYHUB</span><span>04 — OPEN MODEL PRISM</span><span>05 — VISIONCLAUDE</span><span>06 — SECRET4AGENT</span></div>
   </section>
   <section class="collection-section container" id="products">
     <div class="section-heading"><div><p class="collection-label">{t.projectsEyebrow}</p><h2>{t.projectsTitle}</h2></div><p>{t.projectsIntro}</p></div>
