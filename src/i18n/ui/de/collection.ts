@@ -17,6 +17,7 @@ export const collection: Dictionary['collection'] = {
   visionCategory: 'WEARABLES / MCP-KANAL', secretCategory: 'SECRETS / MCP-TOOL',
   visionDescription: 'Verwandelt ein iPhone, Android-Handy oder eine Meta-Ray-Ban-Brille in Claude Codes Augen und Ohren: Kamera und Stimme flie\u00dfen hinein, Claude antwortet per Sprache und kann alle eigenen MCP-Tools und Skills nutzen.',
   secretDescription: 'Ein MCP-Server, \u00fcber den ein Agent ein Secret anfragt und ein Mensch es per maskiertem Formular freigibt. Der Wert ist Ende-zu-Ende verschl\u00fcsselt und landet nie im Chat, im Modell-Kontext oder in einem Log.',
+  habitsCategory: 'GEWOHNHEITEN / MCP-SERVER', habitsDescription: 'Quests aus dem echten Leben f\u00fcr dich und deine KI-Agenten: Spazierg\u00e4nge, Sport und Haushalt bringen Tokens, neue KI-Aufgaben kosten welche. L\u00e4uft lokal und blockiert nie laufende Arbeit.',
   displayDescription: 'Ein Open-Source-Katalog für Display-Web-Apps mit einer Notiz-App und Einrichtungslinks für kompatible Brillen.',
   wearablesEyebrow: 'WEARABLES / OPEN SOURCE',
   wearablesTitle: 'Kleine Apps, direkt im Blick.',

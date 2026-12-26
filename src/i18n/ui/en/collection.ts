@@ -16,6 +16,7 @@ export const collection = {
   visionCategory: 'WEARABLES / MCP CHANNEL', secretCategory: 'SECRETS / MCP TOOL',
   visionDescription: 'Turn an iPhone, Android phone or Meta Ray-Ban glasses into Claude Code\u2019s eyes and ears: camera and voice stream in, Claude answers with voice and can use all of your MCP tools and skills.',
   secretDescription: 'An MCP server that lets an agent request a secret and a human approve it through a masked form. The value is encrypted end to end and never enters the chat, the model context or any log.',
+  habitsCategory: 'HABITS / MCP SERVER', habitsDescription: 'Real life quests for you and your AI agents: walks, sport and chores earn tokens, new AI tasks spend them. Runs locally and never blocks running work.',
   displayDescription: 'An open-source catalog of display web apps, with a notes app and setup links for compatible glasses.',
   wearablesEyebrow: 'WEARABLES / OPEN SOURCE',
   wearablesTitle: 'Small apps, right in your view.',
